@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' data:; font-src 'self' data:; script-src 'self' 'unsafe-inline' blob:; worker-src blob:; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Roomweave · Scan to plan</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<svg hidden aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs id="icons"></defs></svg>
+<header class="mast">
+  <div class="bar">
+    <div class="brand">
+      <svg width="34" height="36" viewBox="0 0 36 38" aria-hidden="true"><path d="M3 10 18 2l15 8v17L18 35 3 27Z" fill="none" stroke="#067972" stroke-width="2.8" stroke-linejoin="round"/><path d="M3 10 18 18l15-8M18 18v17m-8-4V14l15-8m1 25v-9l7-4" fill="none" stroke="#067972" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      <span>Roomweave</span>
+    </div>
+    <span class="tag" data-i="sub"></span>
+    <div class="actions">
+      <button id="lang" class="ghost" aria-label="中文">中文</button>
+      <button id="guide" class="ghost square" data-title="guide" data-icon="help"></button>
+      <span class="sep"></span>
+      <button class="btn" id="open" data-title="open"><i data-icon="folder"></i><span data-i="open"></span></button>
+      <div class="pop">
+        <div class="split">
+          <button class="solid" id="dxf" data-title="dxf"><i data-icon="download"></i><span data-i="dxf"></span></button>
+          <button class="solid square" id="more" data-icon="down" data-title="formats" aria-haspopup="true" aria-expanded="false"></button>
+        </div>
+        <div class="fly right" id="saveOptions" hidden>
+          <button id="png"><i data-icon="image"></i><span data-i="png"></span></button>
+          <button id="json"><i data-icon="save"></i><span data-i="json"></span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="project">
+    <div class="pop">
+      <button id="example" aria-haspopup="true" aria-expanded="false" data-title="choose">
+        <span id="projectName"></span><i data-icon="down"></i>
+      </button>
+      <div id="examples" class="fly" hidden></div>
+      <div class="subtitle"><span class="kind" id="kind"></span><span id="projectSource"></span></div>
+    </div>
+    <div class="summary">
+      <div><span data-i="rooms"></span><strong id="count"></strong></div>
+      <div><span data-i="area"></span><strong id="area"></strong></div>
+      <div><span data-i="check"></span><button class="quiet" id="checks" data-title="next"><span id="reviewCount"></span><i data-icon="next"></i></button></div>
+    </div>
+  </div>
+  <div class="mini-tabs seg" id="tabs">
+    <button id="tabscan" data-i="scan"></button><button id="tabplan" data-i="plan" class="active"></button>
+  </div>
+  <div id="workspace" class="workspace" data-show="plan">
+    <section class="scan pane">
+      <div class="panehead">
+        <h2><i data-icon="cube"></i><span data-i="scan"></span></h2>
+        <div class="seg inverse">
+          <button class="active" id="orbit" data-i="orbit"></button>
+          <button id="topView" data-i="top"></button>
+        </div>
+        <button class="ghost square dark" id="home" data-title="home" data-icon="fit"></button>
+      </div>
+      <div id="stage">
+        <canvas id="source" tabindex="0" data-title="rotate"></canvas>
+        <span id="scanMeta"></span>
+        <div class="gradient" aria-hidden="true"><span id="high"></span><b></b><span>0 m</span></div>
+      </div>
+      <div class="panefoot">
+        <label for="clip"><i data-icon="slice"></i><span data-i="slice"></span></label>
+        <input type="range" id="clip" min=".2" step=".01">
+        <output id="clipVal" for="clip"></output>
+      </div>
+    </section>
+    <section class="plan pane">
+      <div class="panehead">
+        <h2><i data-icon="plan"></i><span data-i="plan"></span></h2>
+        <label class="toggle"><input type="checkbox" id="overlay" data-title="overlay" checked><b></b><span data-i="overlay"></span></label>
+        <span class="sep"></span>
+        <button id="undo" class="ghost square" data-icon="undo" data-title="undo" disabled></button>
+        <button id="redo" class="ghost square" data-icon="redo" data-title="redo" disabled></button>
+        <button id="fit" class="ghost square" data-icon="fit" data-title="home"></button>
+      </div>
+      <div class="drawing">
+        <canvas id="drawing" tabindex="0" data-title="drag"></canvas>
+        <div id="tip" hidden></div>
+      </div>
+      <div class="panefoot">
+        <span class="hint"><i data-icon="pointer"></i><span data-i="drag"></span></span>
+        <div class="zoom"><button id="out" class="ghost square" data-icon="minus" data-title="zoomOut"></button>
+        <button id="zoom" class="quiet" data-title="home">100%</button>
+        <button id="in" class="ghost square" data-icon="plus" data-title="zoomIn"></button></div>
+      </div>
+    </section>
+  </div>
+  <section class="editor">
+    <div class="context">
+      <div class="field room-field">
+        <label for="room" data-i="room"></label>
+        <div class="select"><select id="room"></select><i data-icon="down"></i></div>
+      </div>
+      <button id="rename" class="ghost square" data-icon="edit" data-title="rename"></button>
+      <button id="tools" class="ghost square" data-icon="divide" data-title="tools"></button>
+    </div>
+    <div class="field face-field">
+      <label for="face" data-i="face"></label>
+      <div class="select"><select id="face"></select><i data-icon="down"></i></div>
+    </div>
+    <div class="field">
+      <label id="spanLabel" for="dimension" data-i="span"></label>
+      <div class="number">
+        <button id="smaller" data-icon="minus" data-title="smaller"></button>
+        <input type="number" id="dimension" inputmode="decimal" min=".12" max="140" step=".01">
+        <span>m</span>
+        <button id="larger" data-icon="plus" data-title="larger"></button>
+      </div>
+    </div>
+    <div class="field">
+      <label for="thickness" data-i="thickness"></label>
+      <div class="number">
+        <input type="number" id="thickness" inputmode="numeric" min="80" max="600" step="10">
+        <span>mm</span>
+      </div>
+    </div>
+    <button id="reset" class="ghost" data-title="reset"><i data-icon="reset"></i><span data-i="reset"></span></button>
+  </section>
+  <aside id="flag" class="notice" hidden><i data-icon="warn"></i><span id="flagText"></span></aside>
+  <footer>
+    <div id="credit"></div>
+    <span class="private"><i data-icon="lock"></i><span data-i="private"></span></span>
+  </footer>
+</main>
+<dialog id="guideBox">
+  <div class="dHead"><h2 data-i="guide"></h2><button class="ghost square" data-close data-title="close" data-icon="x"></button></div>
+  <div id="guideText"></div>
+  <div class="dFoot"><button class="solid" data-close data-i="ok"></button></div>
+</dialog>
+<dialog id="importBox">
+  <div class="dHead"><h2 data-i="open"></h2><button class="ghost square" data-close data-icon="x" data-title="close"></button></div>
+  <div id="importBody">
+    <label class="drop" for="files" tabindex="0" id="drop">
+      <i data-icon="folder"></i><b data-i="drop"></b><span data-i="types"></span>
+      <input type="file" id="files" hidden accept=".obj,.ply,.json">
+    </label>
+    <div class="options">
+      <label><span data-i="units"></span><select id="units"><option value="1">m</option><option value=".01">cm</option><option value=".001">mm</option><option value=".3048">ft</option></select></label>
+      <label><span data-i="up"></span><select id="up"><option value="auto" data-i="auto"></option><option value="z">Z</option><option value="y">Y</option><option value="x">X</option></select></label>
+      <label><span data-i="gap"></span><select id="gap"><option value=".74">0.74 m</option><option value=".94">0.94 m</option><option selected value="1.22">1.22 m</option><option value="1.6">1.60 m</option></select></label>
+    </div>
+    <p data-i="meshNote"></p>
+  </div>
+  <div id="busy" hidden><progress max="4" value="1"></progress><b id="progressLabel" role="status"></b></div>
+  <p id="err" role="alert" hidden></p>
+  <div class="dFoot"><button class="btn" data-close data-i="cancel"></button><button id="process" class="solid" data-i="process" disabled></button></div>
+</dialog>
+<dialog id="renameBox"><div class="dHead"><h2 data-i="rename"></h2><button class="ghost square" data-close data-title="close" data-icon="x"></button></div>
+<input id="newName" maxlength="32" type="text" data-title="room">
+<div class="dFoot"><button class="btn" data-close data-i="cancel"></button><button class="solid" id="applyName" data-i="apply"></button></div></dialog>
+<dialog id="toolsBox">
+  <div class="dHead"><h2 data-i="tools"></h2><button class="ghost square" data-close data-title="close" data-icon="x"></button></div>
+  <div class="seg edit-tabs"><button id="split" data-i="split"></button><button id="merge" data-i="merge"></button><button id="add" data-i="add"></button><button id="remove" data-i="remove"></button></div>
+  <div id="layoutPreview"></div>
+  <b id="layoutInfo"></b>
+  <div class="options" id="splitOptions">
+    <label><span data-i="direction"></span><select id="direction"><option value="0" data-i="vertical"></option><option value="1" data-i="horizontal"></option></select></label>
+    <label><span data-i="offset" id="offsetLabel"></span><input type="number" id="offset" step=".01" min=".12"></label>
+    <label><span data-i="partition"></span><input type="number" id="partition" min="40" max="600" value="120" step="10"></label>
+  </div>
+  <div id="joinOptions" class="options"><label><span data-i="joinWith"></span><select id="neighbor"></select></label></div>
+  <div class="options" id="addOptions">
+    <label><span>X (m)</span><input id="newX" type="number" step=".01"></label><label><span>Y (m)</span><input id="newY" type="number" step=".01"></label>
+    <label><span data-i="newWidth"></span><input id="newWidth" type="number" min=".12" step=".01"></label>
+    <label><span data-i="newHeight"></span><input id="newHeight" type="number" min=".12" step=".01"></label>
+  </div>
+  <p id="layoutExplain"></p><div class="dFoot"><button data-close class="btn" data-i="cancel"></button><button id="applyLayout" class="solid" data-i="apply"></button></div>
+</dialog>
+<dialog id="changeBox"><div class="dHead"><h2 data-i="unsaved"></h2></div><p data-i="leaveNote"></p><div class="dFoot">
+<button class="btn" data-close data-i="cancel"></button><button class="btn" id="saveFirst" data-i="json"></button><button class="solid" id="leave" data-i="discard"></button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="assets/examples.js"></script>
+<script src="geometry.js"></script>
+<script src="import.js"></script>
+<script src="sample.js"></script>
+<script src="segment.js"></script>
+<script src="fit.js"></script>
+<script src="words.js"></script>
+<script src="paint.js"></script>
+<script src="app.js"></script>
+<script src="layout.js"></script>
+<script src="tools.js"></script>
+<script src="events.js"></script>
+</body>
+</html>

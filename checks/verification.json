@@ -1,0 +1,517 @@
+{
+  "courtyard": {
+    "detected": 3,
+    "expected": 3,
+    "matched": 3,
+    "net_m2": 60.591,
+    "reference_m2": 60.564,
+    "reference_perimeter_within_50mm": 1.0,
+    "worst_bidirectional_mm": 2.9,
+    "p95_bidirectional_mm": 2.7,
+    "rooms": [
+      {
+        "reference": 1,
+        "reference_area_m2": 30.232,
+        "match": 1,
+        "iou": 0.9991,
+        "predicted_area_m2": 30.247,
+        "reference_perimeter_within_50mm": 1.0,
+        "p95_bidirectional_mm": 2.6
+      },
+      {
+        "reference": 2,
+        "reference_area_m2": 10.66,
+        "match": 3,
+        "iou": 0.998,
+        "predicted_area_m2": 10.666,
+        "reference_perimeter_within_50mm": 1.0,
+        "p95_bidirectional_mm": 2.4
+      },
+      {
+        "reference": 3,
+        "reference_area_m2": 19.672,
+        "match": 2,
+        "iou": 0.9988,
+        "predicted_area_m2": 19.678,
+        "reference_perimeter_within_50mm": 1.0,
+        "p95_bidirectional_mm": 2.8
+      }
+    ]
+  },
+  "gallery": {
+    "detected": 4,
+    "expected": 4,
+    "matched": 4,
+    "net_m2": 75.853,
+    "reference_m2": 75.834,
+    "reference_perimeter_within_50mm": 1.0,
+    "worst_bidirectional_mm": 4.6,
+    "p95_bidirectional_mm": 3.5,
+    "rooms": [
+      {
+        "reference": 1,
+        "reference_area_m2": 31.73,
+        "match": 1,
+        "iou": 0.9988,
+        "predicted_area_m2": 31.737,
+        "reference_perimeter_within_50mm": 1.0,
+        "p95_bidirectional_mm": 3.5
+      },
+      {
+        "reference": 2,
+        "reference_area_m2": 7.952,
+        "match": 2,
+        "iou": 0.9978,
+        "predicted_area_m2": 7.96,
+        "reference_perimeter_within_50mm": 1.0,
+        "p95_bidirectional_mm": 4.3
+      },
+      {
+        "reference": 3,
+        "reference_area_m2": 10.054,
+        "match": 4,
+        "iou": 0.998,
+        "predicted_area_m2": 10.07,
+        "reference_perimeter_within_50mm": 1.0,
+        "p95_bidirectional_mm": 3.1
+      },
+      {
+        "reference": 4,
+        "reference_area_m2": 26.098,
+        "match": 3,
+        "iou": 0.999,
+        "predicted_area_m2": 26.085,
+        "reference_perimeter_within_50mm": 1.0,
+        "p95_bidirectional_mm": 3.1
+      }
+    ]
+  },
+  "apartment-c": {
+    "detected": 8,
+    "expected": 7,
+    "matched": 7,
+    "net_m2": 62.12,
+    "reference_m2": 70.447,
+    "reference_perimeter_within_50mm": 0.5344,
+    "worst_bidirectional_mm": 4741.6,
+    "p95_bidirectional_mm": 760.6,
+    "rooms": [
+      {
+        "reference": 1,
+        "reference_area_m2": 8.27,
+        "match": 8,
+        "iou": 0.8396,
+        "predicted_area_m2": 6.944,
+        "reference_perimeter_within_50mm": 0.5053,
+        "p95_bidirectional_mm": 311.4,
+        "space": "kitchenRoom"
+      },
+      {
+        "reference": 2,
+        "reference_area_m2": 4.125,
+        "match": 6,
+        "iou": 0.9153,
+        "predicted_area_m2": 3.959,
+        "reference_perimeter_within_50mm": 0.6682,
+        "p95_bidirectional_mm": 88.0,
+        "space": "bathRoom2"
+      },
+      {
+        "reference": 3,
+        "reference_area_m2": 3.73,
+        "match": 5,
+        "iou": 0.6132,
+        "predicted_area_m2": 2.43,
+        "reference_perimeter_within_50mm": 0.4804,
+        "p95_bidirectional_mm": 760.6,
+        "space": "bathRoom1"
+      },
+      {
+        "reference": 4,
+        "reference_area_m2": 10.868,
+        "match": 2,
+        "iou": 0.9514,
+        "predicted_area_m2": 10.38,
+        "reference_perimeter_within_50mm": 0.7218,
+        "p95_bidirectional_mm": 117.6,
+        "space": "bedRoom2"
+      },
+      {
+        "reference": 5,
+        "reference_area_m2": 13.286,
+        "match": 1,
+        "iou": 0.9106,
+        "predicted_area_m2": 12.588,
+        "reference_perimeter_within_50mm": 0.7079,
+        "p95_bidirectional_mm": 288.0,
+        "space": "bedRoom1"
+      },
+      {
+        "reference": 6,
+        "reference_area_m2": 19.453,
+        "match": 3,
+        "iou": 0.857,
+        "predicted_area_m2": 16.806,
+        "reference_perimeter_within_50mm": 0.5212,
+        "p95_bidirectional_mm": 403.0,
+        "space": "livingRoom"
+      },
+      {
+        "reference": 7,
+        "reference_area_m2": 10.716,
+        "match": 7,
+        "iou": 0.5228,
+        "predicted_area_m2": 5.63,
+        "reference_perimeter_within_50mm": 0.2913,
+        "p95_bidirectional_mm": 4400.5,
+        "space": "corridor"
+      }
+    ],
+    "registration": {
+      "matrix_angle_deg": 270,
+      "translation_m": [
+        4.34513,
+        -5.95195
+      ]
+    }
+  },
+  "apartment-d": {
+    "detected": 9,
+    "expected": 11,
+    "matched": 9,
+    "net_m2": 78.343,
+    "reference_m2": 86.251,
+    "reference_perimeter_within_50mm": 0.522,
+    "worst_bidirectional_mm": 1530.1,
+    "p95_bidirectional_mm": 554.9,
+    "rooms": [
+      {
+        "reference": 1,
+        "reference_area_m2": 19.233,
+        "match": 8,
+        "iou": 0.9504,
+        "predicted_area_m2": 19.438,
+        "reference_perimeter_within_50mm": 0.3216,
+        "p95_bidirectional_mm": 78.9,
+        "space": "livingRoom"
+      },
+      {
+        "reference": 2,
+        "reference_area_m2": 3.853,
+        "match": 4,
+        "iou": 0.8967,
+        "predicted_area_m2": 4.203,
+        "reference_perimeter_within_50mm": 0.8469,
+        "p95_bidirectional_mm": 250.9,
+        "space": "enclosedBalconyRoom"
+      },
+      {
+        "reference": 3,
+        "reference_area_m2": 11.405,
+        "match": 1,
+        "iou": 0.8405,
+        "predicted_area_m2": 9.777,
+        "reference_perimeter_within_50mm": 0.5834,
+        "p95_bidirectional_mm": 554.9,
+        "space": "bedRoom3"
+      },
+      {
+        "reference": 4,
+        "reference_area_m2": 9.968,
+        "match": 6,
+        "iou": 0.9047,
+        "predicted_area_m2": 9.108,
+        "reference_perimeter_within_50mm": 0.4241,
+        "p95_bidirectional_mm": 288.5,
+        "space": "bedRoom2"
+      },
+      {
+        "reference": 5,
+        "reference_area_m2": 3.884,
+        "match": null,
+        "space": "corridorRoom"
+      },
+      {
+        "reference": 6,
+        "reference_area_m2": 1.487,
+        "match": 3,
+        "iou": 0.5463,
+        "predicted_area_m2": 2.648,
+        "reference_perimeter_within_50mm": 0.828,
+        "p95_bidirectional_mm": 1150.0,
+        "space": "bathRoom2"
+      },
+      {
+        "reference": 7,
+        "reference_area_m2": 11.656,
+        "match": 2,
+        "iou": 0.969,
+        "predicted_area_m2": 11.427,
+        "reference_perimeter_within_50mm": 0.8124,
+        "p95_bidirectional_mm": 73.0,
+        "space": "bedRoom1"
+      },
+      {
+        "reference": 8,
+        "reference_area_m2": 4.815,
+        "match": 5,
+        "iou": 0.9032,
+        "predicted_area_m2": 4.349,
+        "reference_perimeter_within_50mm": 0.81,
+        "p95_bidirectional_mm": 211.0,
+        "space": "bathRoom1"
+      },
+      {
+        "reference": 9,
+        "reference_area_m2": 2.557,
+        "match": null,
+        "space": "laundryRoom"
+      },
+      {
+        "reference": 10,
+        "reference_area_m2": 13.226,
+        "match": 7,
+        "iou": 0.6774,
+        "predicted_area_m2": 13.489,
+        "reference_perimeter_within_50mm": 0.4883,
+        "p95_bidirectional_mm": 1388.2,
+        "space": "kitchenRoom"
+      },
+      {
+        "reference": 11,
+        "reference_area_m2": 4.167,
+        "match": 9,
+        "iou": 0.9353,
+        "predicted_area_m2": 3.903,
+        "reference_perimeter_within_50mm": 0.6343,
+        "p95_bidirectional_mm": 54.9,
+        "space": "hallRoom"
+      }
+    ],
+    "registration": {
+      "matrix_angle_deg": 0,
+      "translation_m": [
+        -4.75176,
+        -5.75888
+      ]
+    }
+  },
+  "apartment-c-reviewed": {
+    "detected": 7,
+    "expected": 7,
+    "matched": 7,
+    "net_m2": 62.228,
+    "reference_m2": 70.447,
+    "reference_perimeter_within_50mm": 0.6092,
+    "worst_bidirectional_mm": 1093.8,
+    "p95_bidirectional_mm": 403.0,
+    "rooms": [
+      {
+        "reference": 1,
+        "reference_area_m2": 8.27,
+        "match": 7,
+        "iou": 0.8396,
+        "predicted_area_m2": 6.944,
+        "reference_perimeter_within_50mm": 0.5053,
+        "p95_bidirectional_mm": 311.5,
+        "space": "kitchenRoom"
+      },
+      {
+        "reference": 2,
+        "reference_area_m2": 4.125,
+        "match": 6,
+        "iou": 0.9153,
+        "predicted_area_m2": 3.959,
+        "reference_perimeter_within_50mm": 0.6682,
+        "p95_bidirectional_mm": 88.0,
+        "space": "bathRoom2"
+      },
+      {
+        "reference": 3,
+        "reference_area_m2": 3.73,
+        "match": 5,
+        "iou": 0.6132,
+        "predicted_area_m2": 2.43,
+        "reference_perimeter_within_50mm": 0.4804,
+        "p95_bidirectional_mm": 760.5,
+        "space": "bathRoom1"
+      },
+      {
+        "reference": 4,
+        "reference_area_m2": 10.868,
+        "match": 2,
+        "iou": 0.9514,
+        "predicted_area_m2": 10.38,
+        "reference_perimeter_within_50mm": 0.7218,
+        "p95_bidirectional_mm": 117.5,
+        "space": "bedRoom2"
+      },
+      {
+        "reference": 5,
+        "reference_area_m2": 13.286,
+        "match": 1,
+        "iou": 0.9106,
+        "predicted_area_m2": 12.588,
+        "reference_perimeter_within_50mm": 0.7079,
+        "p95_bidirectional_mm": 288.0,
+        "space": "bedRoom1"
+      },
+      {
+        "reference": 6,
+        "reference_area_m2": 19.453,
+        "match": 3,
+        "iou": 0.857,
+        "predicted_area_m2": 16.806,
+        "reference_perimeter_within_50mm": 0.5212,
+        "p95_bidirectional_mm": 403.0,
+        "space": "livingRoom"
+      },
+      {
+        "reference": 7,
+        "reference_area_m2": 10.716,
+        "match": 4,
+        "iou": 0.848,
+        "predicted_area_m2": 9.121,
+        "reference_perimeter_within_50mm": 0.629,
+        "p95_bidirectional_mm": 570.5,
+        "space": "corridor"
+      }
+    ],
+    "registration": {
+      "matrix_angle_deg": 270,
+      "translation_m": [
+        4.34513,
+        -5.95197
+      ]
+    }
+  },
+  "apartment-d-reviewed": {
+    "detected": 11,
+    "expected": 11,
+    "matched": 11,
+    "net_m2": 82.803,
+    "reference_m2": 86.251,
+    "reference_perimeter_within_50mm": 0.6671,
+    "worst_bidirectional_mm": 562.8,
+    "p95_bidirectional_mm": 202.1,
+    "rooms": [
+      {
+        "reference": 1,
+        "reference_area_m2": 19.233,
+        "match": 8,
+        "iou": 0.9503,
+        "predicted_area_m2": 19.438,
+        "reference_perimeter_within_50mm": 0.3216,
+        "p95_bidirectional_mm": 79.0,
+        "space": "livingRoom"
+      },
+      {
+        "reference": 2,
+        "reference_area_m2": 3.853,
+        "match": 4,
+        "iou": 0.8966,
+        "predicted_area_m2": 4.203,
+        "reference_perimeter_within_50mm": 0.8469,
+        "p95_bidirectional_mm": 251.0,
+        "space": "enclosedBalconyRoom"
+      },
+      {
+        "reference": 3,
+        "reference_area_m2": 11.405,
+        "match": 1,
+        "iou": 0.8405,
+        "predicted_area_m2": 9.777,
+        "reference_perimeter_within_50mm": 0.5834,
+        "p95_bidirectional_mm": 554.8,
+        "space": "bedRoom3"
+      },
+      {
+        "reference": 4,
+        "reference_area_m2": 9.968,
+        "match": 6,
+        "iou": 0.9047,
+        "predicted_area_m2": 9.108,
+        "reference_perimeter_within_50mm": 0.4241,
+        "p95_bidirectional_mm": 288.5,
+        "space": "bedRoom2"
+      },
+      {
+        "reference": 5,
+        "reference_area_m2": 3.884,
+        "match": 10,
+        "iou": 0.9101,
+        "predicted_area_m2": 3.535,
+        "reference_perimeter_within_50mm": 0.5951,
+        "p95_bidirectional_mm": 73.9,
+        "space": "corridorRoom"
+      },
+      {
+        "reference": 6,
+        "reference_area_m2": 1.487,
+        "match": 3,
+        "iou": 0.9574,
+        "predicted_area_m2": 1.496,
+        "reference_perimeter_within_50mm": 1.0,
+        "p95_bidirectional_mm": 22.5,
+        "space": "bathRoom2"
+      },
+      {
+        "reference": 7,
+        "reference_area_m2": 11.656,
+        "match": 2,
+        "iou": 0.969,
+        "predicted_area_m2": 11.427,
+        "reference_perimeter_within_50mm": 0.8124,
+        "p95_bidirectional_mm": 72.9,
+        "space": "bedRoom1"
+      },
+      {
+        "reference": 8,
+        "reference_area_m2": 4.815,
+        "match": 5,
+        "iou": 0.9032,
+        "predicted_area_m2": 4.349,
+        "reference_perimeter_within_50mm": 0.81,
+        "p95_bidirectional_mm": 210.9,
+        "space": "bathRoom1"
+      },
+      {
+        "reference": 9,
+        "reference_area_m2": 2.557,
+        "match": 7,
+        "iou": 0.9961,
+        "predicted_area_m2": 2.567,
+        "reference_perimeter_within_50mm": 1.0,
+        "p95_bidirectional_mm": 5.1,
+        "space": "laundryRoom"
+      },
+      {
+        "reference": 10,
+        "reference_area_m2": 13.226,
+        "match": 11,
+        "iou": 0.9691,
+        "predicted_area_m2": 12.999,
+        "reference_perimeter_within_50mm": 0.824,
+        "p95_bidirectional_mm": 94.9,
+        "space": "kitchenRoom"
+      },
+      {
+        "reference": 11,
+        "reference_area_m2": 4.167,
+        "match": 9,
+        "iou": 0.9352,
+        "predicted_area_m2": 3.903,
+        "reference_perimeter_within_50mm": 0.6343,
+        "p95_bidirectional_mm": 54.8,
+        "space": "hallRoom"
+      }
+    ],
+    "registration": {
+      "matrix_angle_deg": 0,
+      "translation_m": [
+        -4.75165,
+        -5.75894
+      ]
+    }
+  }
+}

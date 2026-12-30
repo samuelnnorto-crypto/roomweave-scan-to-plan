@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+demo/
+derived/
+results/
+iphone/
+examples/textured_output.obj
+/verification.json
+/synthetic-stress.csv
+.DS_Store

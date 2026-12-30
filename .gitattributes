@@ -1,0 +1,10 @@
+* -text
+*.py diff=python
+*.dxf diff
+*.ply binary
+*.gz binary
+*.png binary
+*.mp4 binary
+*.pdf binary
+*.woff2 binary
+*.ttf binary

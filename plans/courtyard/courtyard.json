@@ -1,0 +1,333 @@
+{
+  "schema": "roomweave/1",
+  "units": "m",
+  "file": "courtyard.ply",
+  "pose": {
+    "up": "z",
+    "yaw_deg": 18.688079,
+    "floor_m": 0.75438,
+    "height_m": 2.7202,
+    "direction_strength": 0.96,
+    "origin_xy_m": [
+      0.221,
+      2.248
+    ],
+    "source_to_m": 1.0
+  },
+  "settings": {
+    "exterior_m": 0.2,
+    "gap_m": 1.22,
+    "grid_m": 0.035
+  },
+  "counts": {
+    "vertices": 13126,
+    "triangles": 21139,
+    "samples": 345000
+  },
+  "rooms": [
+    {
+      "points": [
+        [
+          0.0,
+          6.481
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          5.36,
+          0.0
+        ],
+        [
+          5.36,
+          2.599
+        ],
+        [
+          4.203,
+          2.599
+        ],
+        [
+          4.203,
+          6.481
+        ]
+      ],
+      "quality": [
+        {
+          "coverage": 1.0,
+          "residual_mm": 5,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 5,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 9,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 8,
+          "review": false
+        },
+        {
+          "coverage": 0.95,
+          "residual_mm": 11,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 6,
+          "review": false
+        }
+      ],
+      "area_m2": 30.247,
+      "id": "R01",
+      "name": "Room 01"
+    },
+    {
+      "points": [
+        [
+          4.343,
+          2.74
+        ],
+        [
+          9.603,
+          2.74
+        ],
+        [
+          9.603,
+          6.481
+        ],
+        [
+          4.343,
+          6.481
+        ]
+      ],
+      "quality": [
+        {
+          "coverage": 1.0,
+          "residual_mm": 9,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 5,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 5,
+          "review": false
+        },
+        {
+          "coverage": 0.95,
+          "residual_mm": 10,
+          "review": false
+        }
+      ],
+      "area_m2": 19.678,
+      "id": "R02",
+      "name": "Room 02"
+    },
+    {
+      "points": [
+        [
+          9.603,
+          0.0
+        ],
+        [
+          9.603,
+          2.599
+        ],
+        [
+          5.499,
+          2.599
+        ],
+        [
+          5.499,
+          0.0
+        ]
+      ],
+      "quality": [
+        {
+          "coverage": 1.0,
+          "residual_mm": 5,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 9,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 11,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 7,
+          "review": false
+        }
+      ],
+      "area_m2": 10.666,
+      "id": "R03",
+      "name": "Room 03"
+    }
+  ],
+  "area_m2": 60.591,
+  "key": "courtyard",
+  "title": "Courtyard flat",
+  "zh": "庭院公寓",
+  "source": "test",
+  "walls": [
+    [
+      [
+        -0.2,
+        -0.2
+      ],
+      [
+        9.803,
+        -0.2
+      ],
+      [
+        9.803,
+        0.0
+      ],
+      [
+        -0.2,
+        0.0
+      ]
+    ],
+    [
+      [
+        -0.2,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.481
+      ],
+      [
+        -0.2,
+        6.481
+      ]
+    ],
+    [
+      [
+        5.36,
+        0.0
+      ],
+      [
+        5.499,
+        0.0
+      ],
+      [
+        5.499,
+        2.599
+      ],
+      [
+        5.36,
+        2.599
+      ]
+    ],
+    [
+      [
+        9.603,
+        0.0
+      ],
+      [
+        9.803,
+        0.0
+      ],
+      [
+        9.803,
+        2.599
+      ],
+      [
+        9.603,
+        2.599
+      ]
+    ],
+    [
+      [
+        4.203,
+        2.599
+      ],
+      [
+        9.803,
+        2.599
+      ],
+      [
+        9.803,
+        2.74
+      ],
+      [
+        4.203,
+        2.74
+      ]
+    ],
+    [
+      [
+        4.203,
+        2.74
+      ],
+      [
+        4.343,
+        2.74
+      ],
+      [
+        4.343,
+        6.481
+      ],
+      [
+        4.203,
+        6.481
+      ]
+    ],
+    [
+      [
+        9.603,
+        2.74
+      ],
+      [
+        9.803,
+        2.74
+      ],
+      [
+        9.803,
+        6.481
+      ],
+      [
+        9.603,
+        6.481
+      ]
+    ],
+    [
+      [
+        -0.2,
+        6.481
+      ],
+      [
+        9.803,
+        6.481
+      ],
+      [
+        9.803,
+        6.681
+      ],
+      [
+        -0.2,
+        6.681
+      ]
+    ]
+  ]
+}

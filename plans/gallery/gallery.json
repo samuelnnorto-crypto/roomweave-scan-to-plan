@@ -1,0 +1,378 @@
+{
+  "schema": "roomweave/1",
+  "units": "m",
+  "file": "gallery.obj",
+  "pose": {
+    "up": "y",
+    "yaw_deg": -29.826774,
+    "floor_m": 4.17128,
+    "height_m": 2.8785,
+    "direction_strength": 0.918,
+    "origin_xy_m": [
+      6.925,
+      -4.882
+    ],
+    "source_to_m": 1.0
+  },
+  "settings": {
+    "exterior_m": 0.2,
+    "gap_m": 1.22,
+    "grid_m": 0.035
+  },
+  "counts": {
+    "vertices": 16729,
+    "triangles": 25741,
+    "samples": 345000
+  },
+  "rooms": [
+    {
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          4.521,
+          0.0
+        ],
+        [
+          4.521,
+          7.02
+        ],
+        [
+          0.0,
+          7.02
+        ]
+      ],
+      "quality": [
+        {
+          "coverage": 1.0,
+          "residual_mm": 6,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 5,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 6,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 5,
+          "review": false
+        }
+      ],
+      "area_m2": 31.737,
+      "id": "R01",
+      "name": "Room 01"
+    },
+    {
+      "points": [
+        [
+          4.681,
+          0.0
+        ],
+        [
+          7.481,
+          0.0
+        ],
+        [
+          7.481,
+          2.843
+        ],
+        [
+          4.681,
+          2.843
+        ]
+      ],
+      "quality": [
+        {
+          "coverage": 1.0,
+          "residual_mm": 6,
+          "review": false
+        },
+        {
+          "coverage": 0.93,
+          "residual_mm": 12,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 12,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 5,
+          "review": false
+        }
+      ],
+      "area_m2": 7.96,
+      "id": "R02",
+      "name": "Room 02"
+    },
+    {
+      "points": [
+        [
+          4.681,
+          2.982
+        ],
+        [
+          11.141,
+          2.982
+        ],
+        [
+          11.141,
+          7.02
+        ],
+        [
+          4.681,
+          7.02
+        ]
+      ],
+      "quality": [
+        {
+          "coverage": 1.0,
+          "residual_mm": 11,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 4,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 6,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 5,
+          "review": false
+        }
+      ],
+      "area_m2": 26.085,
+      "id": "R03",
+      "name": "Room 03"
+    },
+    {
+      "points": [
+        [
+          7.599,
+          0.0
+        ],
+        [
+          11.141,
+          0.0
+        ],
+        [
+          11.141,
+          2.843
+        ],
+        [
+          7.599,
+          2.843
+        ]
+      ],
+      "quality": [
+        {
+          "coverage": 1.0,
+          "residual_mm": 8,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 5,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 12,
+          "review": false
+        },
+        {
+          "coverage": 1.0,
+          "residual_mm": 13,
+          "review": false
+        }
+      ],
+      "area_m2": 10.07,
+      "id": "R04",
+      "name": "Room 04"
+    }
+  ],
+  "area_m2": 75.853,
+  "key": "gallery",
+  "title": "Gallery flat",
+  "zh": "长廊公寓",
+  "source": "test",
+  "walls": [
+    [
+      [
+        -0.2,
+        -0.2
+      ],
+      [
+        11.341,
+        -0.2
+      ],
+      [
+        11.341,
+        0.0
+      ],
+      [
+        -0.2,
+        0.0
+      ]
+    ],
+    [
+      [
+        -0.2,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        7.02
+      ],
+      [
+        -0.2,
+        7.02
+      ]
+    ],
+    [
+      [
+        4.521,
+        0.0
+      ],
+      [
+        4.681,
+        0.0
+      ],
+      [
+        4.681,
+        2.843
+      ],
+      [
+        4.521,
+        2.843
+      ]
+    ],
+    [
+      [
+        7.481,
+        0.0
+      ],
+      [
+        7.599,
+        0.0
+      ],
+      [
+        7.599,
+        2.843
+      ],
+      [
+        7.481,
+        2.843
+      ]
+    ],
+    [
+      [
+        11.141,
+        0.0
+      ],
+      [
+        11.341,
+        0.0
+      ],
+      [
+        11.341,
+        2.843
+      ],
+      [
+        11.141,
+        2.843
+      ]
+    ],
+    [
+      [
+        4.521,
+        2.843
+      ],
+      [
+        11.341,
+        2.843
+      ],
+      [
+        11.341,
+        2.982
+      ],
+      [
+        4.521,
+        2.982
+      ]
+    ],
+    [
+      [
+        4.521,
+        2.982
+      ],
+      [
+        4.681,
+        2.982
+      ],
+      [
+        4.681,
+        7.02
+      ],
+      [
+        4.521,
+        7.02
+      ]
+    ],
+    [
+      [
+        11.141,
+        2.982
+      ],
+      [
+        11.341,
+        2.982
+      ],
+      [
+        11.341,
+        7.02
+      ],
+      [
+        11.141,
+        7.02
+      ]
+    ],
+    [
+      [
+        -0.2,
+        7.02
+      ],
+      [
+        11.341,
+        7.02
+      ],
+      [
+        11.341,
+        7.22
+      ],
+      [
+        -0.2,
+        7.22
+      ]
+    ]
+  ]
+}

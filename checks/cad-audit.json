@@ -1,0 +1,72 @@
+{
+  "apartment-c": {
+    "metres": true,
+    "closed": true,
+    "walls": 39,
+    "rooms": 8,
+    "matches_project_coordinates": true,
+    "overlapping_interiors": false,
+    "ezdxf_audit_errors": 0,
+    "ezdxf_audit_fixes": 0
+  },
+  "apartment-d": {
+    "metres": true,
+    "closed": true,
+    "walls": 49,
+    "rooms": 9,
+    "matches_project_coordinates": true,
+    "overlapping_interiors": false,
+    "ezdxf_audit_errors": 0,
+    "ezdxf_audit_fixes": 0
+  },
+  "courtyard": {
+    "metres": true,
+    "closed": true,
+    "walls": 8,
+    "rooms": 3,
+    "matches_project_coordinates": true,
+    "overlapping_interiors": false,
+    "ezdxf_audit_errors": 0,
+    "ezdxf_audit_fixes": 0
+  },
+  "gallery": {
+    "metres": true,
+    "closed": true,
+    "walls": 9,
+    "rooms": 4,
+    "matches_project_coordinates": true,
+    "overlapping_interiors": false,
+    "ezdxf_audit_errors": 0,
+    "ezdxf_audit_fixes": 0
+  },
+  "heritage": {
+    "metres": true,
+    "closed": true,
+    "walls": 13,
+    "rooms": 2,
+    "matches_project_coordinates": true,
+    "overlapping_interiors": false,
+    "ezdxf_audit_errors": 0,
+    "ezdxf_audit_fixes": 0
+  },
+  "apartment-c-reviewed": {
+    "metres": true,
+    "closed": true,
+    "walls": 38,
+    "rooms": 7,
+    "matches_project_coordinates": true,
+    "overlapping_interiors": false,
+    "ezdxf_audit_errors": 0,
+    "ezdxf_audit_fixes": 0
+  },
+  "apartment-d-reviewed": {
+    "metres": true,
+    "closed": true,
+    "walls": 49,
+    "rooms": 11,
+    "matches_project_coordinates": true,
+    "overlapping_interiors": false,
+    "ezdxf_audit_errors": 0,
+    "ezdxf_audit_fixes": 0
+  }
+}

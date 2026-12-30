@@ -1,0 +1,15 @@
+[
+  "initial load with network disabled",
+  "review navigation, locale, 3D view, cut and overlay",
+  "topology split, merge, add, delete and corridor repair",
+  "numeric dimensions, thickness, undo, redo and reset",
+  "real pointer drag, rename, pending edit guard",
+  "DXF, PNG, JSON download and project reopen",
+  "invalid input rejected without overwriting edits",
+  "worker extraction examples/courtyard.ply",
+  "worker extraction examples/gallery.obj",
+  "worker extraction cache/6665294.obj",
+  "worker extraction examples/apartmentC.ply",
+  "worker extraction examples/apartmentD.ply",
+  "responsive sizing and view switching, 320 to 1440 px"
+]
